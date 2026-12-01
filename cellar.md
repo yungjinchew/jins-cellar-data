@@ -1,4 +1,4 @@
-# Jin's Wine Cellar — snapshot 2026-11-30
+# Jin's Wine Cellar — snapshot 2026-12-01
 
 _Auto-exported from CellarTracker via Supabase, refreshed daily. 21 bottles, S$1,858 total (16 red, 3 white, 2 sparkling)._
 
