@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T18:17:08.285Z",
+  "generated_at": "2026-12-02T23:32:31.000Z",
   "source": "CellarTracker via Supabase",
-  "refresh_ran_at": "2026-12-01T18:17:02.334+00:00",
+  "refresh_ran_at": "2026-12-02T23:32:24.174+00:00",
   "last_inventory_change": "2026-11-25",
   "summary": {
     "bottles": 21,
@@ -27,7 +27,7 @@
       "drink_to": 2035,
       "status": "drink-now",
       "my_rating_10": null,
-      "community_score_100": 92.8,
+      "community_score_100": 92.9,
       "critics": {}
     },
     {
@@ -60,7 +60,7 @@
       "region": "Bordeaux",
       "country": "France",
       "quantity": 1,
-      "value_sgd": 69.2886,
+      "value_sgd": 69.063,
       "drink_from": 2024,
       "drink_to": 2032,
       "status": "drink-now",
@@ -252,7 +252,7 @@
       "region": "Champagne",
       "country": "France",
       "quantity": 1,
-      "value_sgd": 72.7015,
+      "value_sgd": 73.0319,
       "drink_from": 2024,
       "drink_to": 2040,
       "status": "drink-now",
@@ -738,19 +738,19 @@
       "rated": false
     },
     {
-      "wine": "Caves d'Esclans Whispering Angel",
-      "vintage": 2024,
-      "color": "Rosé",
-      "varietal": "Rosé Blend",
+      "wine": "Hamilton Russell Vineyards Pinot Noir",
+      "vintage": 2023,
+      "color": "Red",
+      "varietal": "Pinot Noir",
       "date": "2025-12-31",
       "my_rating_10": null,
       "rated": false
     },
     {
-      "wine": "Hamilton Russell Vineyards Pinot Noir",
-      "vintage": 2023,
-      "color": "Red",
-      "varietal": "Pinot Noir",
+      "wine": "Caves d'Esclans Whispering Angel",
+      "vintage": 2024,
+      "color": "Rosé",
+      "varietal": "Rosé Blend",
       "date": "2025-12-31",
       "my_rating_10": null,
       "rated": false
