@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T23:32:31.000Z",
+  "generated_at": "2026-12-04T02:39:48.544Z",
   "source": "CellarTracker via Supabase",
-  "refresh_ran_at": "2026-12-02T23:32:24.174+00:00",
+  "refresh_ran_at": "2026-12-04T02:39:41.8+00:00",
   "last_inventory_change": "2026-11-25",
   "summary": {
     "bottles": 21,
-    "total_value_sgd": 1858,
+    "total_value_sgd": 1860,
     "reds": 16,
     "whites": 3,
     "sparkling": 2
@@ -41,7 +41,7 @@
       "region": "Bordeaux",
       "country": "France",
       "quantity": 1,
-      "value_sgd": 70.4331,
+      "value_sgd": 73.0798,
       "drink_from": 2023,
       "drink_to": 2034,
       "status": "drink-now",
@@ -252,7 +252,7 @@
       "region": "Champagne",
       "country": "France",
       "quantity": 1,
-      "value_sgd": 73.0319,
+      "value_sgd": 72.4357,
       "drink_from": 2024,
       "drink_to": 2040,
       "status": "drink-now",
