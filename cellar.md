@@ -1,6 +1,6 @@
-# Jin's Wine Cellar — snapshot 2026-12-08
+# Jin's Wine Cellar — snapshot 2026-12-09
 
-_Auto-exported from CellarTracker via Supabase, refreshed daily. 23 bottles, S$1,909 total (16 red, 5 white, 2 sparkling)._
+_Auto-exported from CellarTracker via Supabase, refreshed daily. 23 bottles, S$1,908 total (16 red, 5 white, 2 sparkling)._
 
 _Inventory last changed 2026-12-07. A steady bottle count between daily refreshes is normal — it means the cellar hasn't changed since then, not that the sync is stale._
 
@@ -18,7 +18,7 @@ Legend: **Status** = Drink now / Hold / Past peak (drinking window vs current ye
 | 2015 | Clos Apalta | Clos Apalta | Red | Red Bordeaux Blend | Rapel Valley | 2021-2031 | Drink now | S$169 |  | 93.6  |
 | 2020 | Domaine de la Charbonnière Châteauneuf-du-Pape Cuvée Vieilles Vignes | Domaine de la Charbonnière | Red | Grenache Blend | Rhône | 2025-2034 | Drink now | S$89 |  | 92.8  |
 | 2023 | Domaine Les 4 Vents Crozes-Hermitage La Rage | Domaine Les 4 Vents | White | White Blend | Rhône |  | Drink now |  |  |   |
-| 2020 | Dominio del Aguila Ribera del Duero Reserva | Dominio del Aguila | Red | Tempranillo | Castilla y León | 2025-2038 | Drink now | S$107 |  | 92.2  |
+| 2020 | Dominio del Aguila Ribera del Duero Reserva | Dominio del Aguila | Red | Tempranillo | Castilla y León | 2025-2039 | Drink now | S$106 |  | 92.2  |
 | 2023 | Dominique Cornin Pouilly-Fuissé | Dominique Cornin | White | Chardonnay | Burgundy | 2026-2030 | Drink now | S$46 |  |   |
 | 2019 | Fattoria Petrolo Galatrona | Fattoria Petrolo | Red | Merlot | Tuscany | 2025-2040 | Drink now | S$131 |  | 94.1  |
 | 2023 | Lethbridge Wines Pinot Noir | Lethbridge Wines | Red | Pinot Noir | Victoria | 2026-2030 | Drink now | S$41 |  | 89  |
