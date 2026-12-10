@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T13:54:24.686Z",
+  "generated_at": "2026-12-10T16:06:41.874Z",
   "source": "CellarTracker via Supabase",
-  "refresh_ran_at": "2026-12-09T13:54:17.672+00:00",
+  "refresh_ran_at": "2026-12-10T16:06:37.133+00:00",
   "last_inventory_change": "2026-12-07",
   "summary": {
     "bottles": 23,
-    "total_value_sgd": 1908,
+    "total_value_sgd": 1909,
     "reds": 16,
     "whites": 5,
     "sparkling": 2
@@ -176,7 +176,7 @@
       "region": "Castilla y León",
       "country": "Spain",
       "quantity": 1,
-      "value_sgd": 106.2751,
+      "value_sgd": 105.9583,
       "drink_from": 2025,
       "drink_to": 2039,
       "status": "drink-now",
@@ -290,7 +290,7 @@
       "region": "Champagne",
       "country": "France",
       "quantity": 1,
-      "value_sgd": 72.9291,
+      "value_sgd": 73.896,
       "drink_from": 2024,
       "drink_to": 2040,
       "status": "drink-now",
