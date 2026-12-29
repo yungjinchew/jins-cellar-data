@@ -1,4 +1,4 @@
-# Jin's Wine Cellar — snapshot 2026-12-28
+# Jin's Wine Cellar — snapshot 2026-12-29
 
 _Auto-exported from CellarTracker via Supabase, refreshed daily. 23 bottles, S$1,874 total (16 red, 5 white, 2 sparkling)._
 
@@ -31,7 +31,7 @@ Legend: **Status** = Drink now / Hold / Past peak (drinking window vs current ye
 | 2024 | Dr. Loosen Wehlener Sonnenuhr Riesling Kabinett | Dr. Loosen | White | Riesling | Mosel Saar Ruwer | 2028-2038 | Hold | S$26 |  | 89.7 JG 93+ |
 | 2022 | Dr. Loosen Ürziger Würzgarten Riesling Großes Gewächs Alte Reben Reserve | Dr. Loosen | White | Riesling | Mosel Saar Ruwer | 2030-2044 | Hold | S$88 |  |   |
 | 2020 | Negretti Barolo | Negretti | Red | Nebbiolo | Piedmont | 2027-2038 | Hold | S$65 |  | 88  |
-| 2021 | Paul Jaboulet Aîné Côte-Rôtie Les Jumelles | Paul Jaboulet Aîné | Red | Syrah | Rhône | 2030-2041 | Hold | S$94 |  |   |
+| 2021 | Paul Jaboulet Aîné Côte-Rôtie Les Jumelles | Paul Jaboulet Aîné | Red | Syrah | Rhône | 2029-2037 | Hold | S$94 |  |   |
 | NV | Taittinger Prelude | Taittinger | White | Champagne Blend | Champagne | 2030-2065 | Hold | S$91 |  | 90.6 JG 93+ |
 
 ## Recently tasted, top rated (Jin's /10)
