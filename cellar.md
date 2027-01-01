@@ -1,6 +1,6 @@
-# Jin's Wine Cellar — snapshot 2026-12-31
+# Jin's Wine Cellar — snapshot 2027-01-01
 
-_Auto-exported from CellarTracker via Supabase, refreshed daily. 23 bottles, S$1,875 total (16 red, 5 white, 2 sparkling)._
+_Auto-exported from CellarTracker via Supabase, refreshed daily. 23 bottles, S$1,877 total (16 red, 5 white, 2 sparkling)._
 
 _Inventory last changed 2026-12-07. A steady bottle count between daily refreshes is normal — it means the cellar hasn't changed since then, not that the sync is stale._
 
@@ -14,9 +14,11 @@ Legend: **Status** = Drink now / Hold / Past peak (drinking window vs current ye
 | 2017 | Château Montrose La Dame de Montrose | Château Montrose | Red | Red Bordeaux Blend | Bordeaux | 2023-2034 | Drink now | S$68 |  | 90  |
 | 2018 | Château Moulin Riche | Château Moulin Riche | Red | Red Bordeaux Blend | Bordeaux | 2024-2032 | Drink now | S$70 |  | 90.5  |
 | 2012 | Château Pichon-Longueville Baron | Château Pichon-Longueville Baron | Red | Red Bordeaux Blend | Bordeaux | 2020-2035 | Drink now | S$196 |  | 91.9 JG 86-89? |
+| 2020 | Château Rouget | Château Rouget | Red | Red Bordeaux Blend | Bordeaux | 2027-2039 | Drink now | S$61 |  | 91.9  |
 | 2018 | Clos Apalta Le Petit Clos | Clos Apalta | Red | Red Bordeaux Blend | Rapel Valley | 2024-2032 | Drink now | S$67 |  | 91.4  |
 | 2015 | Clos Apalta | Clos Apalta | Red | Red Bordeaux Blend | Rapel Valley | 2021-2031 | Drink now | S$168 |  | 93.6  |
 | 2020 | Domaine de la Charbonnière Châteauneuf-du-Pape Cuvée Vieilles Vignes | Domaine de la Charbonnière | Red | Grenache Blend | Rhône | 2025-2034 | Drink now | S$88 |  | 92.8  |
+| 2022 | Domaine Jean Chauvenet Nuits-Saint-Georges Vieilles Vignes | Domaine Jean Chauvenet | Red | Pinot Noir | Burgundy | 2027-2035 | Drink now | S$85 |  |   |
 | 2023 | Domaine Les 4 Vents Crozes-Hermitage La Rage | Domaine Les 4 Vents | White | White Blend | Rhône |  | Drink now |  |  |   |
 | 2020 | Dominio del Aguila Ribera del Duero Reserva | Dominio del Aguila | Red | Tempranillo | Castilla y León | 2025-2039 | Drink now | S$78 |  | 92  |
 | 2023 | Dominique Cornin Pouilly-Fuissé | Dominique Cornin | White | Chardonnay | Burgundy | 2026-2030 | Drink now | S$44 |  |   |
@@ -24,15 +26,17 @@ Legend: **Status** = Drink now / Hold / Past peak (drinking window vs current ye
 | 2023 | Lethbridge Wines Pinot Noir | Lethbridge Wines | Red | Pinot Noir | Victoria | 2026-2030 | Drink now | S$41 |  | 89  |
 | 2021 | Luce Lucé Tentuna Luce | Luce | Red | Merlot | Tuscany | 2026-2046 | Drink now |  |  |   |
 | 2022 | Mount Horrocks Sémillon | Mount Horrocks | White | Sémillon | South Australia | 2025-2031 | Drink now | S$38 |  | 88.5  |
-| NV | Pol Roger Champagne Brut Réserve | Pol Roger | White | Champagne Blend | Champagne | 2024-2040 | Drink now | S$75 |  | 90.1 JG 92 |
+| 2020 | Negretti Barolo | Negretti | Red | Nebbiolo | Piedmont | 2027-2038 | Drink now | S$65 |  | 88  |
+| NV | Pol Roger Champagne Brut Réserve | Pol Roger | White | Champagne Blend | Champagne | 2024-2040 | Drink now | S$76 |  | 90.1 JG 92 |
 | 2020 | Castelli Martinozzi Brunello di Montalcino | Castelli Martinozzi | Red | Sangiovese | Tuscany | 2028-2036 | Hold | S$43 |  |   |
-| 2020 | Château Rouget | Château Rouget | Red | Red Bordeaux Blend | Bordeaux | 2027-2039 | Hold | S$61 |  | 91.9  |
-| 2022 | Domaine Jean Chauvenet Nuits-Saint-Georges Vieilles Vignes | Domaine Jean Chauvenet | Red | Pinot Noir | Burgundy | 2027-2035 | Hold | S$85 |  |   |
 | 2024 | Dr. Loosen Wehlener Sonnenuhr Riesling Kabinett | Dr. Loosen | White | Riesling | Mosel Saar Ruwer | 2028-2038 | Hold | S$26 |  | 89.7 JG 93+ |
 | 2022 | Dr. Loosen Ürziger Würzgarten Riesling Großes Gewächs Alte Reben Reserve | Dr. Loosen | White | Riesling | Mosel Saar Ruwer | 2030-2045 | Hold | S$88 |  |   |
-| 2020 | Negretti Barolo | Negretti | Red | Nebbiolo | Piedmont | 2027-2038 | Hold | S$65 |  | 88  |
 | 2021 | Paul Jaboulet Aîné Côte-Rôtie Les Jumelles | Paul Jaboulet Aîné | Red | Syrah | Rhône | 2029-2037 | Hold | S$94 |  |   |
-| NV | Taittinger Prelude | Taittinger | White | Champagne Blend | Champagne | 2030-2065 | Hold | S$95 |  | 90.6 JG 93+ |
+| NV | Taittinger Prelude | Taittinger | White | Champagne Blend | Champagne | 2030-2065 | Hold | S$96 |  | 90.6 JG 93+ |
+
+## Drink soon
+
+- 2023 Domaine Les 4 Vents Crozes-Hermitage La Rage (Domaine Les 4 Vents) — window closes 2028
 
 ## Recently tasted, top rated (Jin's /10)
 
